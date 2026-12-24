@@ -129,11 +129,11 @@ def showDis(figure,n,s,w,e,numSteps):
     x,y=getTrace(numSteps,anyDrunk(n,s,w,e))
     x=pylab.array(x)
     y=pylab.array(y)
-    plt.plot((x**2+y**2)**0.5,'b-')
+    plt.plot((x**2+y**2),'b-')
     plt.show()
 
 #输出
-showPath('f1',1,1,1,1,100)
-showDis('f1',1,1,1,1,100)
+showPath('f1',1,1,1,1,1000)
+showDis('f1',1,1,1,1,1000)
 showPath('f2',1.5,1,1,1,100)
 showDis('f2',1.5,1,1,1,100)
