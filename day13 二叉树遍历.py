@@ -14,7 +14,7 @@ def bfs(root: TreeNode):
     while point<len(l):
         if not l[point].left is None:
             l.append(l[point].left)
-        if not l[point].left is None:
+        if not l[point].right is None:
             l.append(l[point].right)
         point+=1
     return l

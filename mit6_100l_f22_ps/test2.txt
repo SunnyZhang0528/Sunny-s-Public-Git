@@ -1,0 +1,1 @@
+Python is great! Hello world: learn Python, write code, and have fun.
